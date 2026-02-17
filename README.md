@@ -1,0 +1,2 @@
+# Uzum-pro
+Uzum proda
